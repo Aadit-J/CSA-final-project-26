@@ -162,9 +162,7 @@ public class PlaylistManager {
     // =========================================================================
     // STUDENT EXTENSION METHODS
     // =========================================================================
-        public String getPlaylistName() {
-    return playlistName;
-    }
+
     /**
      * Removes the first song matching title (case-insensitive), shifts remaining
      * elements left, sets the vacated trailing slot to null, and updates songCount.
