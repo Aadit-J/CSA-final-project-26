@@ -97,17 +97,18 @@ public class PlaylistManager {
      * @reviewer Aadit
      */
     public Song getMostPlayedSong() {
-        if (songCount == 0) {
-            return null;
+    Song topSong = null;
+    for (int i = 0; i < songCount; i++) {
+        if (songs[i].getTitle().trim().length() == 0) {
+            continue;
         }
-        Song topSong = songs[0];
-        for (int i = 1; i < songCount; i++) {
-            if (songs[i].getPlayCount() > topSong.getPlayCount()) {
-                topSong = songs[i];
-            }
+        if (topSong == null || songs[i].getPlayCount() > topSong.getPlayCount()) {
+            topSong = songs[i];
         }
-        return topSong;
     }
+    return topSong;
+}
+    
 
     /**
      * Generates a single String containing the initials of every song title in the playlist.

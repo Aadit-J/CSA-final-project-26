@@ -11,6 +11,8 @@ public class StreamPulseRunner {
         System.out.println("=== TEST 1: Formatted Duration ===");
         System.out.println("Expected: \"Espresso\" by Sabrina Carpenter (2:55) - Plays: 0");
         System.out.println("Actual:   " + gymMix.getArtistSpotlight("Sabrina Carpenter")); // Also tests extension later
+        //Song[] spotlight = gymMix.getArtistSpotlight("Sabrina Carpenter");
+        //System.out.println("Actual:   " + spotlight[0]); 
 
         System.out.println("\n=== TEST 2: Play Song (Case-Insensitive) ===");
         boolean played = gymMix.playSong("levitating");
